@@ -1,0 +1,36 @@
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    border-radius: 10px;
+}
+.history-list, .reviews-list {
+    list-style: none;
+    padding: 0;
+}
+.list-item {
+    border: 1px solid #e0e0e0;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    background: #f9f9f9;
+}
+.status-pending { color: orange; }
+.status-accepted { color: green; }
+.status-declined { color: red; }
+.rating-stars { color: gold; font-size: 1.2em; }
+.error { color: #d32f2f; font-weight: bold; }
+button {
+    background: #1976d2;
+    color: #fff;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+button:hover {
+    background: #1565c0;
+}

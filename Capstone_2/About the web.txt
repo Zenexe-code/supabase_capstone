@@ -1,0 +1,144 @@
+Start:
+-Login with a role base management for users (Customer, Freelancer/Salon Owner)
+-Admin Acc to manage database and view reports
+
+All also have different view on web/database:
+ 
+Customer interface: (all done)
+Search-
+Search Salon/Freelancer 
+Query Salon/Freelancer 
+Display Search results
+
+Set Appointment - 
+Set Appointment
+Request Details 
+Provide details 
+Request time and date
+Set time and date 
+Store in database Appointment details 
+Confirm the appointment 
+Send Appointment notification
+
+Reviews -
+Rate and Comment store to database after
+Confirmation
+View Reviews Retrieve Reviews from database
+Display Reviews
+Chat
+Store chat messages in database
+Facilitate Chat
+
+Report Issues -
+Report Bugs and store in database
+Report User and store in database
+
+Edit Information -
+Display current information
+Edit information update information in database
+Save/Cancel
+Confirm
+
+Delete information/profile-
+Confirm Deletion 
+Delete information 
+Delete profile information in database
+Confirmation
+
+History-
+View transaction/appointment history
+Retrieve from database
+Display Transaction/appointment history
+
+
+Freelancer/Salon Owner interface:(all done)
+Manage Appointment -
+Manage Appointment
+Retrieve pending Appointment from database 
+View Appointment Details
+(Accept Appointment)
+Accept
+Update Appointment status to accepted
+Confirmation (Appointment Accepted)
+(Decline Appointment)
+Decline
+Update Appointment status to Decline
+Confirmation (Appointment Decline)
+
+Manage Profile -
+Manage Profile
+Update profile data in database
+Display profile information and services
+(Edit /Delete information and services)
+Edit or Delete Information and Services
+Update/Delete Profile Information/Service in database
+Save/Cancel
+Confirm
+
+History/rating -
+View History of appointment
+Retrieve appointment history in database
+Display appointment history
+View Rating & Reviews
+Retrieve Own Rating and Reviews 
+Display Rating and Reviews
+Chat
+Store Chat Messages (optional for history)
+Facilitate Chat
+
+Report Issues -
+Report Bugs and store in database
+Report User and store in database
+
+Admin interface: (all done)
+
+Manage Users-
+Manage user
+Retrieve user list in database
+View User
+users must have > button Modify Users
+Modify Users
+Update User Information
+Confirmation (user Modified)
+Delete User
+Delete User
+Delete User information
+Confirmation
+
+Manage system -
+Manage System 
+Retrieve System Reports from Database
+Report Data
+View Reports
+Retrieve system analytics
+Analytics data
+View analytics data
+
+
+Manage Profile -
+Manage Profile
+Retrieve Admin profile data in database
+Display Admin Information
+Edit information
+Update Admin Profile information in database
+Save/Cancel
+Confirmation
+Delete information
+Delete Admin Profile information
+Confirmation (if deleted)
+
+
+others needed to add:
+
+Password reset: 
+password reset in both customer and freelancer in there profile as well as a forgot password on the login incase they forgot a password it will send a request to the admin and the admin will reset the password after reset the admin will confirm as it will send an email to the users to there email once the reset request has been reset  
+
+chat system:
+a way to communicate with both users for details about schedule change or other matter for both custom1er and freelancer/salon owner
+ 
+notification system:
+a notification that will send to the customer if there appointment/book has been accepted or canceled by the freelancer/salon owner as well as another notification system for the freelancer/salon owner if they receive a appointment
+
+Css style:
+
+Database: Laravel

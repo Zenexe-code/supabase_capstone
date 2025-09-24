@@ -1,0 +1,59 @@
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    border-radius: 10px;
+}
+.appointment-card {
+    border: 1px solid #e0e0e0;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    background: #f9f9f9;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.appointment-details {
+    flex-grow: 1;
+}
+.appointment-actions button {
+    margin-left: 5px;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.btn-accept {
+    background-color: #28a745;
+    color: #fff;
+}
+.btn-accept:hover {
+    background-color: #218838;
+}
+.btn-decline {
+    background-color: #dc3545;
+    color: #fff;
+}
+.btn-decline:hover {
+    background-color: #c82333;
+}
+.error {
+    color: #d32f2f;
+    font-weight: bold;
+}
+button {
+    background: #1976d2;
+    color: #fff;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+button:hover {
+    background: #1565c0;
+}
